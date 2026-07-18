@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تصفح جميع ملفات وسكربتات FiveM من Yas Store."><meta name="theme-color" content="#070a12">
+  <title>الملفات | Yas Store</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="products">
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <header class="site-header" id="siteHeader"><div class="container nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">Y</span><span class="brand-copy"><b>YAS</b><small>STORE</small></span></a>
+    <nav class="main-nav" id="mainNav"><a href="index.html">الرئيسية</a><a class="active" href="products.html">الملفات</a><a href="faq.html">الأسئلة الشائعة</a><a href="contact.html">تواصل معنا</a></nav>
+    <div class="nav-actions"><button class="icon-button cart-button" type="button" data-cart-open aria-label="فتح السلة"><svg viewBox="0 0 24 24"><path d="M3 3h2l2.2 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20 7H6M9 20h.01M17 20h.01"/></svg><span class="cart-count" data-cart-count>0</span></button><a class="button button-primary nav-cta" href="https://discord.gg/b5bAhj8ERA" target="_blank" rel="noopener">انضم للديسكورد</a><button class="menu-toggle" type="button" data-menu-toggle aria-label="فتح القائمة"><span></span><span></span><span></span></button></div>
+  </div></header>
+  <main>
+    <section class="page-hero"><div class="container reveal"><div class="breadcrumb"><a href="index.html">الرئيسية</a><span>/</span><b>الملفات</b></div><span class="kicker">مكتبة Yas Store</span><h1>ملفات تصنع <span class="gradient-text">الفرق</span></h1><p>اختر ما يناسب سيرفرك من أنظمة وواجهات وأدوات مبنية لـ QBCore.</p></div></section>
+    <section class="section catalog-section"><div class="container">
+      <div class="catalog-tools reveal">
+        <label class="search-box"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" data-product-search placeholder="ابحث عن ملف..." autocomplete="off"></label>
+        <div class="filter-tabs" data-filter-tabs><button class="active" data-filter="all">الكل</button><button data-filter="scripts">سكربتات</button><button data-filter="files">حزم ملفات</button></div>
+        <label class="sort-select"><span>ترتيب:</span><select data-product-sort><option value="featured">المميزة</option><option value="price-asc">السعر: الأقل</option><option value="price-desc">السعر: الأعلى</option><option value="name">الاسم</option></select></label>
+      </div>
+      <div class="catalog-summary"><p>عرض <b data-results-count>0</b> ملفات</p></div>
+      <div class="product-grid catalog-grid" data-product-catalog></div>
+      <div class="empty-state" data-empty-state hidden><div class="feature-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div><h3>لم نجد ملفًا بهذا الاسم</h3><p>جرّب كلمة أخرى أو اعرض جميع التصنيفات.</p><button class="button button-secondary" type="button" data-reset-filter>عرض الكل</button></div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark">Y</span><span class="brand-copy"><b>YAS</b><small>STORE</small></span></a><p>ملفات FiveM حديثة، مصممة بعناية لتمنح سيرفرك فرقًا واضحًا.</p></div><div><h4>المتجر</h4><a href="products.html">جميع المنتجات</a><a href="products.html?category=scripts">السكربتات</a><a href="products.html?category=files">حزم الملفات</a></div><div><h4>المساعدة</h4><a href="faq.html">الأسئلة الشائعة</a><a href="contact.html">تواصل معنا</a><a href="contact.html#support">الدعم الفني</a></div><div><h4>المجتمع</h4><a href="https://discord.gg/b5bAhj8ERA" target="_blank" rel="noopener">Discord</a><span class="footer-note">نرد عليك بأسرع وقت ممكن.</span></div></div><div class="container footer-bottom"><p>© <span data-year></span> Yas Store. جميع الحقوق محفوظة.</p><p>غير تابع لـ Rockstar Games أو Cfx.re.</p></div></footer>
+  <div class="cart-drawer" data-cart-drawer aria-hidden="true"><button class="drawer-backdrop" type="button" data-cart-close></button><aside class="drawer-panel"><div class="drawer-head"><div><span class="kicker">مشترياتك</span><h3>السلة</h3></div><button class="icon-button" type="button" data-cart-close>×</button></div><div class="drawer-items" data-cart-items></div><div class="drawer-footer"><div class="cart-total"><span>الإجمالي</span><strong data-cart-total>$0</strong></div><a class="button button-primary button-full" data-checkout href="https://discord.gg/b5bAhj8ERA" target="_blank" rel="noopener">إكمال الطلب عبر ديسكورد</a><small>سيتم تأكيد الطلب والدفع داخل ديسكورد.</small></div></aside></div>
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+  <script src="assets/js/products-data.js"></script><script src="assets/js/main.js"></script><script src="assets/js/catalog.js"></script>
+</body></html>
